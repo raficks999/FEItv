@@ -1,0 +1,10 @@
+1;Homem-Aranha;Filme de Herói;0
+2;Os Farofeiros;Filme de Comédia;0
+3;Super Mario Bros;Filme de Animação;0
+4;Velozes e Furiosos;Corrida e Ação;1
+5;Interestelar;Filme de Espaço;0
+6;Garfield: Fora de Casa;Animação e Comédia;1
+7;Um Filme Minecraft;Live Action de Game;0
+8;Backrooms: Um Não Lugar;Terror;0
+9;Tropa de Elite;Ação e Tiros;0
+10;Michael;Baseado em Fatos Reais;0
